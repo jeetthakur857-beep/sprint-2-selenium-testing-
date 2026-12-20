@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CineBook - Movie Ticket Booking</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 650px; margin: 30px auto; }
+        .movie-card { border: 1px solid #ccc; padding: 12px; margin-bottom: 10px; border-radius: 6px; }
+        input, select { display: block; width: 95%; padding: 7px; margin: 6px 0 12px; }
+        button { padding: 8px 14px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>CineBook Movie Ticket Portal</h1>
+
+    <section id="movies">
+        <h2>Now Showing</h2>
+        <div class="movie-card">
+            <h3>Avengers: Endgame</h3>
+            <p>Price: ₹200</p>
+            <button onclick="selectMovie('Avengers: Endgame', 200)">Select</button>
+        </div>
+        <div class="movie-card">
+            <h3>Inception</h3>
+            <p>Price: ₹250</p>
+            <button onclick="selectMovie('Inception', 250)">Select</button>
+        </div>
+        <div class="movie-card">
+            <h3>Interstellar</h3>
+            <p>Price: ₹300</p>
+            <button onclick="selectMovie('Interstellar', 300)">Select</button>
+        </div>
+    </section>
+
+    <section id="booking">
+        <h2>Book Your Tickets</h2>
+        <input type="text" id="selectedMovie" readonly placeholder="Selected Movie">
+        <input type="text" id="custName" name="name" placeholder="Full Name">
+        <input type="text" id="custEmail" name="email" placeholder="Email Address">
+        <input type="text" id="custPhone" name="phone" placeholder="Phone Number">
+
+        <label for="seats">Number of Seats:</label>
+        <select id="seats">
+            <option value="1">1 Seat</option>
+            <option value="2">2 Seats</option>
+            <option value="3">3 Seats</option>
+        </select>
+
+        <input type="text" id="promo" placeholder="Promo Code (Use SAVE50 for ₹50 off)">
+        <button id="calcBtn" onclick="calculateTotal()">Calculate Total</button>
+        <p>Total Price: ₹<span id="totalPrice">0</span></p>
+
+        <button id="bookBtn" onclick="bookTicket()">Confirm Booking</button>
+        <p id="bookingMsg" style="font-weight: bold;"></p>
+    </section>
+
+    <script>
+        let currentPrice = 200;
+
+        function selectMovie(name, price) {
+            document.getElementById("selectedMovie").value = name;
+            currentPrice = price;
+            document.getElementById("totalPrice").innerText = price;
+        }
+
+        function calculateTotal() {
+            let seats = parseInt(document.getElementById("seats").value);
+            let promo = document.getElementById("promo").value.trim().toUpperCase();
+            let total = currentPrice * seats;
+
+            // bug: subtracts 10 instead of 50
+            if (promo === "SAVE50") {
+                total = total - 10;
+            }
+            document.getElementById("totalPrice").innerText = total;
+        }
+
+        function bookTicket() {
+            // bug: no empty field check
+            document.getElementById("bookingMsg").innerText = "Booking Confirmed!";
+        }
+    </script>
+</body>
+</html>

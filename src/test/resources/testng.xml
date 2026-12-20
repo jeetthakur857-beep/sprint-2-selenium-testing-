@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Movie Booking Automation Suite">
+    <test name="Movie Booking Regression Tests">
+        <classes>
+            <class name="com.movie.tests.HomePageTest"/>
+            <class name="com.movie.tests.MovieListTest"/>
+            <class name="com.movie.tests.BookingFormTest"/>
+            <class name="com.movie.tests.EmailValidationTest"/>
+            <class name="com.movie.tests.BookingEndToEndTest"/>
+        </classes>
+    </test>
+</suite>
