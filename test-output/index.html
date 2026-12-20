@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 2 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Movie_Booking_Automation_Suite" class="navigator-link">
+              <span class="suite-name border-failed">Movie Booking Automation Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Movie_Booking_Automation_Suite" class="navigator-link ">
+                    <span>D:\CODE\Java Code\MovieBookingAutomation\src\test\resources\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Movie_Booking_Automation_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Movie_Booking_Automation_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Movie_Booking_Automation_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Movie_Booking_Automation_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Movie_Booking_Automation_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Movie_Booking_Automation_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">10 methods, 2 failed,   8 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Movie_Booking_Automation_Suite" class="hide-methods failed suite-Movie_Booking_Automation_Suite"> (hide)</a> <!-- hide-methods failed suite-Movie_Booking_Automation_Suite -->
+                      <a href="#" panel-name="suite-Movie_Booking_Automation_Suite" class="show-methods failed suite-Movie_Booking_Automation_Suite"> (show)</a> <!-- show-methods failed suite-Movie_Booking_Automation_Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Movie_Booking_Automation_Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Movie_Booking_Automation_Suite" title="com.movie.tests.BookingFormTest" class="method navigator-link" hash-for-method="verifyEmptyMandatoryFields">verifyEmptyMandatoryFields</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Movie_Booking_Automation_Suite" title="com.movie.tests.BookingFormTest" class="method navigator-link" hash-for-method="verifyPromoCodeDiscount">verifyPromoCodeDiscount</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Movie_Booking_Automation_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Movie_Booking_Automation_Suite" class="hide-methods passed suite-Movie_Booking_Automation_Suite"> (hide)</a> <!-- hide-methods passed suite-Movie_Booking_Automation_Suite -->
+                      <a href="#" panel-name="suite-Movie_Booking_Automation_Suite" class="show-methods passed suite-Movie_Booking_Automation_Suite"> (show)</a> <!-- show-methods passed suite-Movie_Booking_Automation_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Movie_Booking_Automation_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Movie_Booking_Automation_Suite" title="com.movie.tests.BookingEndToEndTest" class="method navigator-link" hash-for-method="completeBookingFlow">completeBookingFlow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Movie_Booking_Automation_Suite" title="com.movie.tests.EmailValidationTest" class="method navigator-link" hash-for-method="emailDataTest(priya@yahoo.com)">emailDataTest(priya@yahoo.com)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Movie_Booking_Automation_Suite" title="com.movie.tests.EmailValidationTest" class="method navigator-link" hash-for-method="emailDataTest(rahul@gmail.com)">emailDataTest(rahul@gmail.com)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Movie_Booking_Automation_Suite" title="com.movie.tests.BookingFormTest" class="method navigator-link" hash-for-method="enterCustomerDetails">enterCustomerDetails</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Movie_Booking_Automation_Suite" title="com.movie.tests.MovieListTest" class="method navigator-link" hash-for-method="verifyMovieCards">verifyMovieCards</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Movie_Booking_Automation_Suite" title="com.movie.tests.MovieListTest" class="method navigator-link" hash-for-method="verifyMovieNames">verifyMovieNames</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Movie_Booking_Automation_Suite" title="com.movie.tests.HomePageTest" class="method navigator-link" hash-for-method="verifySectionsDisplayed">verifySectionsDisplayed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Movie_Booking_Automation_Suite" title="com.movie.tests.HomePageTest" class="method navigator-link" hash-for-method="verifyTitle">verifyTitle</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Movie_Booking_Automation_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Movie_Booking_Automation_Suite" class="panel Movie_Booking_Automation_Suite">
+          <div class="suite-Movie_Booking_Automation_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.movie.tests.BookingFormTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyEmptyMandatoryFields">
+                  </a> <!-- verifyEmptyMandatoryFields -->
+                  <span class="method-name">verifyEmptyMandatoryFields</span>
+                  <div class="stack-trace">java.lang.AssertionError: Bug Found: Booking confirmed even with empty fields expected [Please fill all mandatory fields] but found [Booking Confirmed!]
+	at com.movie.tests.BookingFormTest.verifyEmptyMandatoryFields(BookingFormTest.java:33)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 30 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyPromoCodeDiscount">
+                  </a> <!-- verifyPromoCodeDiscount -->
+                  <span class="method-name">verifyPromoCodeDiscount</span>
+                  <div class="stack-trace">java.lang.AssertionError: Bug Found: Promo code SAVE50 did not deduct Rs. 50 expected [350] but found [390]
+	at com.movie.tests.BookingFormTest.verifyPromoCodeDiscount(BookingFormTest.java:46)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 30 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Movie_Booking_Automation_Suite-class-failed -->
+          <div class="suite-Movie_Booking_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.movie.tests.MovieListTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyMovieCards">
+                  </a> <!-- verifyMovieCards -->
+                  <span class="method-name">verifyMovieCards</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyMovieNames">
+                  </a> <!-- verifyMovieNames -->
+                  <span class="method-name">verifyMovieNames</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Movie_Booking_Automation_Suite-class-passed -->
+          <div class="suite-Movie_Booking_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.movie.tests.HomePageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifySectionsDisplayed">
+                  </a> <!-- verifySectionsDisplayed -->
+                  <span class="method-name">verifySectionsDisplayed</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyTitle">
+                  </a> <!-- verifyTitle -->
+                  <span class="method-name">verifyTitle</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Movie_Booking_Automation_Suite-class-passed -->
+          <div class="suite-Movie_Booking_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.movie.tests.EmailValidationTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="emailDataTest(priya@yahoo.com)">
+                  </a> <!-- emailDataTest(priya@yahoo.com) -->
+                  <span class="method-name">emailDataTest</span>
+                  <span class="parameters">(priya@yahoo.com)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="emailDataTest(rahul@gmail.com)">
+                  </a> <!-- emailDataTest(rahul@gmail.com) -->
+                  <span class="method-name">emailDataTest</span>
+                  <span class="parameters">(rahul@gmail.com)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Movie_Booking_Automation_Suite-class-passed -->
+          <div class="suite-Movie_Booking_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.movie.tests.BookingEndToEndTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="completeBookingFlow">
+                  </a> <!-- completeBookingFlow -->
+                  <span class="method-name">completeBookingFlow</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Movie_Booking_Automation_Suite-class-passed -->
+          <div class="suite-Movie_Booking_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.movie.tests.BookingFormTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="enterCustomerDetails">
+                  </a> <!-- enterCustomerDetails -->
+                  <span class="method-name">enterCustomerDetails</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Movie_Booking_Automation_Suite-class-passed -->
+        </div> <!-- panel Movie_Booking_Automation_Suite -->
+        <div panel-name="test-xml-Movie_Booking_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">D:\CODE\Java Code\MovieBookingAutomation\src\test\resources\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Movie Booking Automation Suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Movie Booking Regression Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.movie.tests.HomePageTest&quot;/&gt;
+      &lt;class name=&quot;com.movie.tests.MovieListTest&quot;/&gt;
+      &lt;class name=&quot;com.movie.tests.BookingFormTest&quot;/&gt;
+      &lt;class name=&quot;com.movie.tests.EmailValidationTest&quot;/&gt;
+      &lt;class name=&quot;com.movie.tests.BookingEndToEndTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Movie Booking Regression Tests --&gt;
+&lt;/suite&gt; &lt;!-- Movie Booking Automation Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Movie_Booking_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Movie Booking Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Movie Booking Regression Tests (5 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Movie_Booking_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Movie Booking Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Movie_Booking_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Movie Booking Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Movie_Booking_Automation_Suite');
+function tableData_Movie_Booking_Automation_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(10);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'completeBookingFlow')
+data.setCell(0, 2, 'com.movie.tests.BookingEndToEndTest')
+data.setCell(0, 3, 594);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'enterCustomerDetails')
+data.setCell(1, 2, 'com.movie.tests.BookingFormTest')
+data.setCell(1, 3, 522);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'verifyPromoCodeDiscount')
+data.setCell(2, 2, 'com.movie.tests.BookingFormTest')
+data.setCell(2, 3, 347);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'verifyEmptyMandatoryFields')
+data.setCell(3, 2, 'com.movie.tests.BookingFormTest')
+data.setCell(3, 3, 210);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'emailDataTest')
+data.setCell(4, 2, 'com.movie.tests.EmailValidationTest')
+data.setCell(4, 3, 146);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'emailDataTest')
+data.setCell(5, 2, 'com.movie.tests.EmailValidationTest')
+data.setCell(5, 3, 134);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'verifySectionsDisplayed')
+data.setCell(6, 2, 'com.movie.tests.HomePageTest')
+data.setCell(6, 3, 109);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'verifyMovieNames')
+data.setCell(7, 2, 'com.movie.tests.MovieListTest')
+data.setCell(7, 3, 87);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'verifyMovieCards')
+data.setCell(8, 2, 'com.movie.tests.MovieListTest')
+data.setCell(8, 3, 54);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'verifyTitle')
+data.setCell(9, 2, 'com.movie.tests.HomePageTest')
+data.setCell(9, 3, 41);
+window.suiteTableData['Movie_Booking_Automation_Suite']= { tableData: data, tableDiv: 'times-div-Movie_Booking_Automation_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 2 seconds</span>
+              <div id="times-div-Movie_Booking_Automation_Suite">
+              </div> <!-- times-div-Movie_Booking_Automation_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Movie_Booking_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Movie Booking Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Movie_Booking_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Movie_Booking_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.movie.tests.HomePageTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyTitle</span>
+                <span class="method-start">6550 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">6596 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">6882 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifySectionsDisplayed</span>
+                <span class="method-start">7862 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">7975 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.movie.tests.MovieListTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">8289 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyMovieCards</span>
+                <span class="method-start">9444 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">9500 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">9788 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyMovieNames</span>
+                <span class="method-start">10928 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">11024 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.movie.tests.BookingFormTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">11299 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">enterCustomerDetails</span>
+                <span class="method-start">12554 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">13080 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">13414 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyEmptyMandatoryFields</span>
+                <span class="method-start">14561 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">14773 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">15118 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyPromoCodeDiscount</span>
+                <span class="method-start">16197 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">16547 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.movie.tests.EmailValidationTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">16798 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">emailDataTest(rahul@gmail.com)</span>
+                <span class="method-start">18006 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">18142 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">18472 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">emailDataTest(priya@yahoo.com)</span>
+                <span class="method-start">19572 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">19719 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.movie.tests.BookingEndToEndTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">19960 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">completeBookingFlow</span>
+                <span class="method-start">21063 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">21659 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Movie Booking Automation Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Movie Booking Regression Tests(failed)">
+    <classes>
+      <class name="com.movie.tests.BookingFormTest">
+        <methods>
+          <include name="verifyEmptyMandatoryFields"/>
+          <include name="verifyPromoCodeDiscount"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.movie.tests.BookingFormTest -->
+    </classes>
+  </test> <!-- Movie Booking Regression Tests(failed) -->
+</suite> <!-- Failed suite [Movie Booking Automation Suite] -->
